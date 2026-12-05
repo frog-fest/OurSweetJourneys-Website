@@ -1,3 +1,9 @@
+0.2.8 – 2026-12-05
+* Änderung: Datenschutzerklärung – Standort: einmaliges Auslesen beim Öffnen einer laufenden Reise (nur mit erteilter Erlaubnis, nur auf dem Gerät) zum Sortieren der Orte nach Entfernung ergänzt.
+* Änderung: Datenschutzerklärung – Merkliste (gemerkte Hotels, Orte und Hinweise) bei den gespeicherten Inhalten ergänzt, „Fürs nächste Mal“ entfällt; Standort auch beim Festhalten eines Hotels an der aktuellen Position.
+* Änderung: Datenschutzerklärung – Navigation wahlweise über die Navigations-App des Handys (nur das Ziel wird übergeben).
+* Änderung: Datenschutzerklärung – Google Maps: Der Link enthält nur Ziel und ggf. Start der gewählten Route (auch der Heimatort bei „Nach Hause“) und wird erst beim Antippen übergeben.
+
 0.2.7 – 2026-11-23
 * Neu: Datenschutzerklärung – Rail-Pass (Name, Pass-Nummer, Gültigkeit, Reisetage) sowie Strecken und Höhenmeter der Etappen ergänzt.
 
