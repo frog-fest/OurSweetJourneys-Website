@@ -1,3 +1,6 @@
+0.2.9 – 2026-12-06
+* Änderung: Datenschutzerklärung – Orte in der Nähe eines Kartenpunkts über Photon (komoot), ersatzweise Overpass: Koordinaten werden erst beim Übernehmen eines gesetzten Punkts übertragen; genaue Ortsangaben des gewählten Orts über Nominatim. Empfängerliste ergänzt.
+
 0.2.8 – 2026-12-05
 * Änderung: Datenschutzerklärung – Standort: einmaliges Auslesen beim Öffnen einer laufenden Reise (nur mit erteilter Erlaubnis, nur auf dem Gerät) zum Sortieren der Orte nach Entfernung ergänzt.
 * Änderung: Datenschutzerklärung – Merkliste (gemerkte Hotels, Orte und Hinweise) bei den gespeicherten Inhalten ergänzt, „Fürs nächste Mal“ entfällt; Standort auch beim Festhalten eines Hotels an der aktuellen Position.
