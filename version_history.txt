@@ -1,3 +1,6 @@
+0.2.10 – 2026-12-06
+* Änderung: Datenschutzerklärung – Umkreis der Orte in der Nähe eines Kartenpunkts 160 m statt 100 m.
+
 0.2.9 – 2026-12-06
 * Änderung: Datenschutzerklärung – Orte in der Nähe eines Kartenpunkts über Photon (komoot), ersatzweise Overpass: Koordinaten werden erst beim Übernehmen eines gesetzten Punkts übertragen; genaue Ortsangaben des gewählten Orts über Nominatim. Empfängerliste ergänzt.
 
