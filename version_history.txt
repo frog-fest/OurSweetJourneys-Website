@@ -1,3 +1,6 @@
+0.2.11 – 2026-12-07
+* Änderung: Datenschutzerklärung – Adresse zu Hause statt nur Heimatort (gespeichert auf dem Gerät und in der Sicherung, Ziel bei „Nach Hause“); ans Wetter gehen nur auf etwa 1 km gerundete Koordinaten; Nominatim auch beim Übernehmen des aktuellen Standorts als Adresse zu Hause.
+
 0.2.10 – 2026-12-06
 * Änderung: Datenschutzerklärung – Umkreis der Orte in der Nähe eines Kartenpunkts 160 m statt 100 m.
 
