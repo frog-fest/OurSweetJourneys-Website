@@ -1,3 +1,7 @@
+0.3.0 – 2026-12-19
+* Neu: Nutzungsbedingungen – Abschnitt 9 „Kostenlose Testphase und spätere Kosten“ (Anker #testphase, aus der App verlinkt): Testversion, derzeit kostenlos; App oder einzelne Funktionen können später kostenpflichtig werden, kein Anspruch auf dauerhaft kostenlose Nutzung, keine Kosten ohne ausdrückliche Bestellung. Folgende Abschnitte neu nummeriert (10–13), Stand 19. Dezember 2026.
+* Änderung: Nutzungsbedingungen, Abschnitt „Verfügbarkeit und Änderungen“: Bestehende Funktionen können jederzeit geändert, eingeschränkt oder wieder entfernt werden; kein Anspruch darauf, dass alles so bleibt.
+
 0.2.12 – 2026-12-17
 * Änderung: Datenschutzerklärung – Austausch mit der App BestLunch auf dem Gerät (Prüfen, ob sie installiert ist; übergebene Angaben bei „Lokale in der Nähe“, „In BestLunch öffnen“ und beim Übernehmen eines Lokals) ergänzt; Stand 17. Dezember 2026.
 
